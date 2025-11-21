@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>じゃんけんゲーム</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+  <h1>じゃんけんゲーム</h1>
+
+  <div id="menu">
+    <button id="btnAcchimuite">じゃんけん＆あっち向いてホイ</button>
+    <button id="btnTataite">叩いて被ってじゃんけんポン</button>
+  </div>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script>
+    $(function() {
+      // 各ゲーム画面に移動
+      $("#btnAcchimuite").on("click", function() {
+        window.location.href = "acchimuite.html";
+      });
+      $("#btnTataite").on("click", function() {
+        window.location.href = "tataite.html";
+      });
+    });
+  </script>
+</body>
+</html>
